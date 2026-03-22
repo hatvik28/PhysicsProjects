@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Double Slit Experiment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Double Slit Experiment</h1>
+    <div id="mode-indicator">Wave Mode &mdash; No Observer</div>
+  </header>
+
+  <main>
+    <div id="canvas-container">
+      <canvas id="sim-canvas"></canvas>
+      <div id="observer" title="Drag me onto the slits!">
+        <svg viewBox="0 0 64 64" width="48" height="48">
+          <ellipse cx="32" cy="32" rx="28" ry="18" fill="none" stroke="currentColor" stroke-width="3"/>
+          <circle cx="32" cy="32" r="10" fill="currentColor"/>
+          <circle cx="32" cy="32" r="5" fill="#0a0a1a"/>
+        </svg>
+        <span>Observer</span>
+      </div>
+      <div id="drop-zone"></div>
+    </div>
+
+    <aside id="controls">
+      <h2>Controls</h2>
+      <label>
+        Particle Rate
+        <input type="range" id="rate-slider" min="1" max="30" value="10" />
+      </label>
+      <label>
+        Wavelength
+        <input type="range" id="wavelength-slider" min="380" max="700" value="500" />
+        <span id="wavelength-value">500 nm</span>
+      </label>
+      <label>
+        Slit Separation
+        <input type="range" id="separation-slider" min="20" max="120" value="60" />
+      </label>
+      <label>
+        Slit Width
+        <input type="range" id="width-slider" min="4" max="30" value="10" />
+      </label>
+      <div class="btn-row">
+        <button id="pause-btn" title="Pause / Play">
+          <svg id="pause-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+            <rect x="5" y="3" width="4" height="18" rx="1"/>
+            <rect x="15" y="3" width="4" height="18" rx="1"/>
+          </svg>
+          <svg id="play-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="display:none">
+            <polygon points="5,3 19,12 5,21"/>
+          </svg>
+          <span id="pause-label">Pause</span>
+        </button>
+        <button id="reset-btn">Reset Screen</button>
+      </div>
+      <a href="faq.html" class="faq-link">FAQ &mdash; Learn More</a>
+    </aside>
+  </main>
+
+  <footer id="info-panel">
+    <p id="explanation">
+      Particles pass through both slits simultaneously, creating an interference pattern on the detector screen.
+      Drag the <strong>Observer</strong> onto the slits to collapse the wave function.
+    </p>
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

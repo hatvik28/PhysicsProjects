@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ — Double Slit Experiment</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="faq.css" />
+</head>
+<body class="faq-body">
+  <header>
+    <h1>Double Slit Experiment</h1>
+    <a href="index.html" class="back-link">&larr; Back to Simulation</a>
+  </header>
+
+  <article class="faq-content">
+    <h2>Frequently Asked Questions</h2>
+
+    <details open>
+      <summary>What is the double slit experiment?</summary>
+      <p>
+        The double slit experiment is one of the most famous experiments in
+        physics. First performed by Thomas Young in 1801 with light, it
+        demonstrates that particles such as photons and electrons exhibit
+        <strong>wave-like behavior</strong> — they can interfere with
+        themselves, producing a pattern of bright and dark bands (fringes) on
+        a detector screen.
+      </p>
+      <p>
+        A source fires particles toward a barrier containing two narrow slits.
+        On the far side of the barrier, a detector screen records where each
+        particle lands. Over many particles, the pattern that emerges depends
+        on whether or not anyone is "watching" which slit each particle goes
+        through.
+      </p>
+    </details>
+
+    <details>
+      <summary>What is an interference pattern?</summary>
+      <p>
+        When waves pass through two slits, the wavefronts emerging from each
+        slit overlap. At some positions on the screen the peaks of both waves
+        arrive together (<strong>constructive interference</strong>) creating
+        bright bands. At other positions a peak meets a trough
+        (<strong>destructive interference</strong>) and they cancel out,
+        creating dark bands.
+      </p>
+      <p>
+        The spacing of these fringes depends on the wavelength of the
+        particles, the distance between the slits, and the distance to the
+        detector screen. The mathematical formula is:
+      </p>
+      <pre>I(y) = cos²(π d y / λ L) × sinc²(π a y / λ L)</pre>
+      <p>
+        where <em>d</em> is slit separation, <em>a</em> is slit width,
+        <em>λ</em> is wavelength, and <em>L</em> is the distance to the
+        screen.
+      </p>
+    </details>
+
+    <details>
+      <summary>What happens when you add an observer?</summary>
+      <p>
+        This is the most surprising part. When a detector is placed at the
+        slits to determine <em>which slit</em> each particle passes through,
+        the interference pattern <strong>disappears</strong>. Instead of many
+        fringes, you see just two clumps — one behind each slit — exactly
+        what you'd expect if the particles were simple bullets traveling
+        through one slit or the other.
+      </p>
+      <p>
+        The act of measuring "which path" the particle took collapses the
+        wave function. The particle is no longer in a superposition of
+        passing through both slits — it must be at one slit or the other.
+        Without superposition, there is no interference.
+      </p>
+    </details>
+
+    <details>
+      <summary>Does "observer" mean a conscious person has to watch?</summary>
+      <p>
+        No. In quantum mechanics, "observation" or "measurement" refers to
+        any physical interaction that extracts which-path information —
+        for example, a photon bouncing off the particle near the slit. It
+        does not require consciousness. Any device or interaction that could
+        <em>in principle</em> reveal which slit the particle went through is
+        sufficient to destroy the interference pattern.
+      </p>
+    </details>
+
+    <details>
+      <summary>Has this experiment been done with real particles?</summary>
+      <p>
+        Yes — many times, with many kinds of particles:
+      </p>
+      <ul>
+        <li><strong>Photons</strong> (light) — Thomas Young, 1801</li>
+        <li><strong>Electrons</strong> — Davisson and Germer (1927), Jönsson (1961), Tonomura et al. (1989, one electron at a time)</li>
+        <li><strong>Neutrons</strong> — Zeilinger et al. (1988)</li>
+        <li><strong>Atoms</strong> — Carnal and Mlynek (1991)</li>
+        <li><strong>Large molecules</strong> (C₆₀ fullerenes) — Arndt et al. (1999)</li>
+      </ul>
+      <p>
+        In every case, the interference pattern appears when no which-path
+        information is available, and disappears when it is.
+      </p>
+    </details>
+
+    <details>
+      <summary>What is wave-particle duality?</summary>
+      <p>
+        Wave-particle duality is the concept that quantum objects (photons,
+        electrons, atoms, etc.) do not fit neatly into the classical
+        categories of "wave" or "particle." They exhibit properties of
+        <strong>both</strong>, depending on the experimental setup:
+      </p>
+      <ul>
+        <li>When not measured, they propagate like <strong>waves</strong> — showing interference and diffraction.</li>
+        <li>When detected, they appear as <strong>particles</strong> — landing at a single point on the screen.</li>
+      </ul>
+      <p>
+        The double slit experiment is the most direct demonstration of this
+        duality.
+      </p>
+    </details>
+
+    <details>
+      <summary>What is a wave function?</summary>
+      <p>
+        In quantum mechanics, a particle's state is described by a
+        <strong>wave function</strong> (usually written ψ). The wave function
+        encodes the probability of finding the particle at each possible
+        position. Squaring its magnitude — |ψ|² — gives the probability
+        density.
+      </p>
+      <p>
+        Before measurement, the wave function can be in a
+        <strong>superposition</strong>: it describes the particle passing
+        through both slits at once. The interference pattern arises because
+        the wave function components from each slit overlap and interfere.
+      </p>
+      <p>
+        When a measurement occurs, the wave function
+        <strong>"collapses"</strong> to a single outcome — the particle is
+        found at one specific location.
+      </p>
+    </details>
+
+    <details>
+      <summary>What do the controls in the simulation do?</summary>
+      <p>The simulation controls let you experiment with the physical parameters:</p>
+      <ul>
+        <li><strong>Particle Rate</strong> — how many particles are emitted per second. Higher rates fill in the pattern faster.</li>
+        <li><strong>Wavelength</strong> — the de Broglie wavelength of the particles (displayed in nm). Shorter wavelengths produce more closely-spaced fringes. The particle color changes to match the corresponding visible light color.</li>
+        <li><strong>Slit Separation</strong> — the distance between the two slits. Wider separation produces more closely-spaced fringes.</li>
+        <li><strong>Slit Width</strong> — the width of each individual slit. Narrower slits produce a wider diffraction envelope.</li>
+        <li><strong>Pause / Play</strong> — freeze or resume the simulation.</li>
+        <li><strong>Reset Screen</strong> — clear the accumulated detector pattern and start fresh.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>Why does the pattern take time to appear?</summary>
+      <p>
+        Each individual particle lands at a seemingly random position on the
+        detector. The interference pattern is a <strong>statistical</strong>
+        effect — it only becomes visible after many particles have been
+        recorded. This is exactly what happens in real experiments: when
+        electrons are sent through one at a time, each makes a single dot,
+        but after thousands of dots the interference pattern emerges.
+      </p>
+    </details>
+
+    <details>
+      <summary>Where can I learn more?</summary>
+      <ul>
+        <li><a href="https://en.wikipedia.org/wiki/Double-slit_experiment" target="_blank" rel="noopener">Wikipedia — Double-slit experiment</a></li>
+        <li><a href="https://www.feynmanlectures.caltech.edu/III_01.html" target="_blank" rel="noopener">Feynman Lectures — Quantum Behavior (Vol. III, Ch. 1)</a></li>
+        <li><a href="https://www.youtube.com/watch?v=Iuv6hY6zsd0" target="_blank" rel="noopener">Veritasium — "Is This What Quantum Mechanics Looks Like?"</a></li>
+      </ul>
+    </details>
+  </article>
+
+  <footer id="info-panel">
+    <p><a href="index.html">&larr; Return to the simulation</a></p>
+  </footer>
+</body>
+</html>
